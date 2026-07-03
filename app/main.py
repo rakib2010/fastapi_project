@@ -43,5 +43,9 @@ async def root():
     return {"message": "Project run successfully"}
 
 
+# if __name__ == "__main__":
+#     uvicorn.run('main:app', host="0.0.0.0", port=8000, reload=True)
+
+
 if __name__ == "__main__":
-    uvicorn.run('main:app', host="0.0.0.0", port=8000, reload=True)
+    uvicorn.run('main:app', host="fastapiproject-production-3968.up.railway.app", reload=True)
