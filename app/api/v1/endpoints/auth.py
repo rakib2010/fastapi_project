@@ -22,7 +22,7 @@ async def login(request: UserLoginRequest, db: AsyncSession = Depends(get_db)):
     user = result.scalar_one_or_none()
     if user is not None and verify_password(request.password.strip(), user.password):
         return success_response(
-            status= 'success',
+            status= 'Login successful',
             data= UserLoginResponse(
                 access_token=encode_access_token(user.id, user.email)
             ).model_dump()
